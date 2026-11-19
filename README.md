@@ -130,6 +130,29 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
+## 🟣 Accenture Training & Certifications
+
+*Completed foundational training in cybersecurity, professional development, and essential workplace skills through Accenture and Fundación Fundaula.*
+
+[![Accenture Training](https://img.shields.io/badge/Accenture-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
+
+**Completed Training**
+
+- **Cybersecurity Fundamentals I:** Completed.
+- **Cybersecurity Fundamentals II:** Completed.
+- **Creativity & Innovation:** Completed.
+- **Teamwork:** Completed.
+- **Self-Organization:** Completed.
+
+**Knowledge Areas**
+
+- Cybersecurity fundamentals and security awareness.
+- Creativity, innovation, and problem-solving.
+- Team collaboration and communication.
+- Personal organization and productivity.
+
+---
+
 ## 🤖 Artificial Intelligence & Machine Learning
 
 *Currently expanding my knowledge of Artificial Intelligence, Machine Learning, and their applications in cloud computing and cybersecurity.*
