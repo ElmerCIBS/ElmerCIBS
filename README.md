@@ -92,7 +92,24 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 *Note: Completion of this training course does not imply that I hold the AWS Certified Cloud Practitioner certification.*
 
 ---
+## 🔥 Palo Alto Networks Training & Cybersecurity
 
+*Completed foundational training in cybersecurity, security operations, and cloud security through Palo Alto Networks.*
+
+[![Palo Alto Networks Training](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
+
+**Completed Training**
+
+- **Cybersecurity Fundamentals:** Completed.
+- **Security Operations Fundamentals:** Completed.
+- **Cloud Security Fundamentals:** Completed.
+
+**Knowledge Areas**
+
+- Cybersecurity fundamentals and security management.
+- Security operations and defensive security concepts.
+- Cloud computing and cloud security fundamentals.
+  
 ## 🛡️ Fortinet Training & Network Security
 
 *Currently developing foundational knowledge of network security, threat prevention, and Fortinet security technologies.*
