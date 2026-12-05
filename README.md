@@ -49,13 +49,13 @@ IT professional with a technical foundation in Networking, Linux, IT Support, an
 
 ---
 
-### Certifications & Professional Training
+### Certifications & Professional Development
 
-*Explore my completed courses, training achievements, and ongoing professional development.*
+Industry-recognized certifications, technical training, and continuous learning.
 
 ### Cisco Networking Academy
 
-*Networking infrastructure, cybersecurity, defensive operations, operating systems, and automation.*
+*Networking, cybersecurity, Linux, defensive security operations, and network automation.*
 
 **Cybersecurity & Defensive Operations**
 
