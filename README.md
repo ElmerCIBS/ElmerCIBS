@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/ElmerCIBS/ElmerCIBS/blob/main/Elmer%20Chavarria%20-%20IT%20Support%20%26%20SOC%20Analyst%20Banner%203.png" alt="Build It. Break It. Fix It. Repeat.png" width="100%">
+  <img src="https://github.com/ElmerCIBS/ElmerCIBS/blob/main/Build It. Break It. Fix It. Repeat.png" alt="Build It. Break It. Fix It. Repeat.png" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Elmer C! </h1>
