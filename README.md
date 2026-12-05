@@ -11,11 +11,7 @@
    San José, Costa Rica
 </p>
 
-I am an IT professional with a technical foundation in networking, Linux, IT support, and cybersecurity through Cisco Networking Academy and hands-on labs.
-
-My interests include network troubleshooting, system administration, defensive security operations, cloud infrastructure, and emerging AI technologies.
-
-My goal is to bridge the gap between reliable IT support, secure network infrastructure, and proactive security monitoring while continuously developing my technical skills.
+IT professional with a technical foundation in Networking, Linux, IT Support, and Cybersecurity. Interested in Network Administration, SOC Operations, Cloud Infrastructure, and emerging technologies. Focused on building secure, reliable systems through hands-on experience and continuous learning.
 
 ---
 
