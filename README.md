@@ -3,12 +3,12 @@
   <img src="https://github.com/ElmerCIBS/ElmerCIBS/blob/main/Elmer%20Chavarria%20-%20IT%20Support%20%26%20SOC%20Analyst%20Banner%203.png" alt="Elmer Chavarria - IT Support & SOC Analyst Banner" width="100%">
 </p>
 
-<h1 align="center">Hi there, I'm Elmer C! 👋🛡️</h1>
+<h1 align="center">Hi there, I'm Elmer C! </h1>
 
 <h3 align="center">IT Support | Cybersecurity & SOC Enthusiast | Cloud Security</h3>
 
 <p align="center">
-  📍 San José, Costa Rica
+   San José, Costa Rica
 </p>
 
 I am an IT professional with a technical foundation in networking, Linux, IT support, and cybersecurity through Cisco Networking Academy and hands-on labs.
@@ -19,7 +19,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
-## 🔗 Connect With Me
+## Connect With Me
 
 <p align="left">
   <a href="https://linkedin.com/in/elmerchavarria/">
@@ -35,29 +35,29 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
-## 🛡️ Cybersecurity Platforms & Practical Learning
+### Cybersecurity Platforms & Practical Learning
 
 *Developing practical cybersecurity skills through hands-on exercises, security challenges, and technical platforms.*
 
-### 🕹️ TryHackMe
+### TryHackMe
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Visit_My_Profile-990000?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/ElmerC)
 
-### 🟩 Hack The Box
+### Hack The Box
 
 [![Hack The Box](https://img.shields.io/badge/Hack_The_Box-Visit_My_Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019e5765-5a46-71e1-9662-639d5b42a35d)
 
-### 🏴‍☠️ Root-Me
+### Root-Me
 
 [![Root-Me](https://img.shields.io/badge/Root--Me-Visit_My_Profile-990000?style=for-the-badge&logo=rootme&logoColor=white)](https://www.root-me.org/CyberStalker?inc=info&lang=es)
 
 ---
 
-## 🏅 Certifications & Professional Training
+### Certifications & Professional Training
 
 *Explore my completed courses, training achievements, and ongoing professional development.*
 
-### 🌐 Cisco Networking Academy
+### Cisco Networking Academy
 
 *Networking infrastructure, cybersecurity, defensive operations, operating systems, and automation.*
 
@@ -82,7 +82,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 [![Python Essentials 1](https://img.shields.io/badge/Python-Python_Essentials_1-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.credly.com/badges/7dd8f8da-e269-4fbe-9d44-be03c863fc54)
 [![IT Essentials](https://img.shields.io/badge/Cisco-IT_Essentials-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3be8cfb6-088c-4f25-84e5-4c8a0c12c54c)
 
-### 🔥 Palo Alto Networks
+### Palo Alto Networks
 
 *Foundational training in cybersecurity, security operations, and cloud security.*
 
@@ -94,7 +94,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 **Knowledge Areas:** Cybersecurity fundamentals, security management, defensive operations, and cloud security.
 
-### ☁️ AWS Skill Builder
+### AWS Skill Builder
 
 *Building foundational knowledge of cloud infrastructure and AWS services.*
 
@@ -111,7 +111,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 *Note: Completion of this training course does not imply that I hold the AWS Certified Cloud Practitioner certification.*
 
-### 🛡️ Fortinet
+### Fortinet
 
 *Currently developing foundational knowledge of network security, threat prevention, and Fortinet security technologies.*
 
@@ -125,7 +125,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 **Learning Focus:** Network security, threat awareness, Fortinet security solutions, and security architectures.
 
-### 🟣 Accenture & Fundación Fundaula
+### Accenture & Fundación Fundaula
 
 *Completed foundational training in cybersecurity, professional development, and essential workplace skills.*
 
@@ -143,16 +143,16 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
-## 🛠️ Technical Skills
+### Technical Skills
 
-### 🌐 Networking & Infrastructure
+### Networking & Infrastructure
 
 ![TCP/IP](https://img.shields.io/badge/Protocols-TCP%2FIP_%7C_OSI-blue?style=flat-square)
 ![DNS/DHCP](https://img.shields.io/badge/Services-DNS_%7C_DHCP_%7C_ARP-blue?style=flat-square)
 ![LAN/WAN](https://img.shields.io/badge/Architecture-LAN_%7C_WAN-blue?style=flat-square)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Tools-Cisco_Packet_Tracer-007A87?style=flat-square&logo=cisco)
 
-### 🔒 Cybersecurity & Defensive Operations
+### Cybersecurity & Defensive Operations
 
 ![Threat Analysis](https://img.shields.io/badge/Security-Threat_Analysis-red?style=flat-square)
 ![Incident Response](https://img.shields.io/badge/Incident-Response-red?style=flat-square)
@@ -162,19 +162,19 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 ![Fortinet](https://img.shields.io/badge/Training-Fortinet_NSE_1--3-EE3124?style=flat-square&logo=fortinet&logoColor=white)
 ![Palo Alto](https://img.shields.io/badge/Training-Palo_Alto_Networks-F15A29?style=flat-square&logo=paloaltonetworks&logoColor=white)
 
-### ☁️ Cloud Computing
+### Cloud Computing
 
 ![AWS](https://img.shields.io/badge/Cloud-AWS_Fundamentals-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Cloud Security](https://img.shields.io/badge/Security-Cloud_Security-FF9900?style=flat-square)
 ![IAM](https://img.shields.io/badge/Identity-IAM_Fundamentals-FF9900?style=flat-square)
 
-### 🤖 Artificial Intelligence
+### Artificial Intelligence
 
 ![AI](https://img.shields.io/badge/Learning-Artificial_Intelligence-8A2BE2?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Learning-Machine_Learning-8A2BE2?style=flat-square)
 ![AI for Cybersecurity](https://img.shields.io/badge/Focus-AI_for_Cybersecurity-8A2BE2?style=flat-square)
 
-### 🖥️ Operating Systems & Programming
+### Operating Systems & Programming
 
 ![Windows](https://img.shields.io/badge/OS-Windows_%26_Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/OS-Linux_Fundamentals-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -182,21 +182,21 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
-## 🚀 Hands-On Labs & Projects
+### Hands-On Labs & Projects
 
 *Developing practical technical skills through networking simulations, cybersecurity exercises, and hands-on projects.*
 
-- 🌐 **CCNA Networking Labs:** Designed, configured, and troubleshot network topologies involving VLANs, routing, switching, and wireless technologies using Cisco Packet Tracer.
-- 🖥️ **Network Diagnostics:** Practiced connectivity troubleshooting using `ping`, `traceroute`, `nslookup`, and `netstat`.
-- 🔒 **Blue Team & Security Labs:** Practicing threat analysis, endpoint security, security controls, vulnerability management, and defensive security fundamentals.
-- ☁️ **Cloud Security Learning:** Developed foundational knowledge of AWS services, cloud infrastructure, and cloud security concepts.
-- 🛡️ **Fortinet Security Training:** Progressing through NSE 1, NSE 2, and NSE 3 learning paths.
-- 🐧 **Linux & Command-Line Practice:** Working with Linux environments, command-line tools, and system administration fundamentals.
-- 🐍 **Python Fundamentals:** Developing scripting skills and exploring automation for technical troubleshooting and security workflows.
+- **CCNA Networking Labs:** Designed, configured, and troubleshot network topologies involving VLANs, routing, switching, and wireless technologies using Cisco Packet Tracer.
+- **Network Diagnostics:** Practiced connectivity troubleshooting using `ping`, `traceroute`, `nslookup`, and `netstat`.
+- **Blue Team & Security Labs:** Practicing threat analysis, endpoint security, security controls, vulnerability management, and defensive security fundamentals.
+- **Cloud Security Learning:** Developed foundational knowledge of AWS services, cloud infrastructure, and cloud security concepts.
+- **Fortinet Security Training:** Progressing through NSE 1, NSE 2, and NSE 3 learning paths.
+- **Linux & Command-Line Practice:** Working with Linux environments, command-line tools, and system administration fundamentals.
+- **Python Fundamentals:** Developing scripting skills and exploring automation for technical troubleshooting and security workflows.
 
 ---
 
-## 🤖 Artificial Intelligence & Emerging Technologies
+### Artificial Intelligence & Emerging Technologies
 
 *Currently expanding my knowledge of Artificial Intelligence, Machine Learning, and their applications in cloud computing and cybersecurity.*
 
@@ -212,7 +212,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
-## 🧠 Soft Skills & Languages
+### Soft Skills & Languages
 
 - **Customer-First Mindset:** Communicating technical concepts clearly to non-technical users and supporting effective issue resolution.
 - **Problem-Solving:** Methodical approach to troubleshooting network connectivity, hardware, and system issues.
@@ -222,7 +222,7 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 
 ---
 
-## 📊 GitHub Analytics
+### GitHub Analytics
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=ElmerCIBS&show_icons=true&theme=tokyonight&hide_border=true" alt="Elmer's GitHub Statistics" />
@@ -235,5 +235,5 @@ My goal is to bridge the gap between reliable IT support, secure network infrast
 ---
 
 <p align="center">
-  <i>Learning every day. Building practical skills. Securing the digital world. 🛡️</i>
+  <i>Learning every day. Building practical skills. Securing the digital world. </i>
 </p>
