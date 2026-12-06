@@ -92,22 +92,31 @@ Industry-recognized certifications, technical training, and continuous learning.
 
 **Knowledge Areas:** Cybersecurity fundamentals, security management, defensive operations, and cloud security.
 
+
 ### AWS Skill Builder
 
-*Building foundational knowledge of cloud infrastructure and AWS services.*
+*Building foundational knowledge of cloud infrastructure, AWS services, and hands-on cloud environments.*
 
-[![AWS Skill Builder](https://img.shields.io/badge/AWS_Skill_Builder-Course_Completed-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://skillbuilder.aws/)
+[![AWS Skill Builder](https://img.shields.io/badge/AWS_Skill_Builder-Training_Completed-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://skillbuilder.aws/)
+
+**Completed Training:**
 
 - **AWS Cloud Practitioner Essentials** — Completed.
+- **AWS Builder Labs: Introduction to AWS Cloud** — Completed.
+- **AWS Technical Essentials** — Completed.
 
 **Knowledge Areas:**
+
 - Cloud computing fundamentals and deployment models.
 - Core AWS compute, storage, database, and networking services.
 - AWS Shared Responsibility Model.
 - Identity and Access Management (IAM).
-- Scalable and resilient cloud infrastructure.
+- AWS infrastructure provisioning and hands-on cloud labs.
+- AWS architecture fundamentals and core technical services.
+- Scalable, secure, and resilient cloud infrastructure.
 
-*Note: Completion of this training course does not imply that I hold the AWS Certified Cloud Practitioner certification.*
+*Note: Completion of these training courses and labs does not imply that I hold the AWS Certified Cloud Practitioner certification.*
+
 
 ### Fortinet
 
