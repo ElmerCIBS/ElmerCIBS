@@ -44,6 +44,10 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 #### Cisco Networking Academy (Verified via Credly)
 
 **Cybersecurity & Defensive Operations**  
+[![Junior Cybersecurity Analyst Career Path](https://img.shields.io/badge/Cisco-Junior_Cybersecurity_Analyst_Career_Path-007A87?style=for-the-badge&logo=cisco&logoColor=white)](PEGA_TU_LINK_DE_CREDLY_AQUI)
+[![CyberOps Associate](https://img.shields.io/badge/Cisco-CyberOps_Associate-007A87?style=for-the-badge&logo=cisco&logoColor=white)](PEGA_TU_LINK_DE_CREDLY_AQUI)
+[![Ethical Hacker](https://img.shields.io/badge/Cisco-Ethical_Hacker-007A87?style=for-the-badge&logo=cisco&logoColor=white)](PEGA_TU_LINK_DE_CREDLY_AQUI)
+[![Cyber Threat Management](https://img.shields.io/badge/Cisco-Cyber_Threat_Management-007A87?style=for-the-badge&logo=cisco&logoColor=white)](PEGA_TU_LINK_DE_CREDLY_AQUI)
 [![Junior Cybersecurity Analyst](https://img.shields.io/badge/Cisco-Junior_Cybersecurity_Analyst-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/23216ba5-f615-4cdb-8845-9fd5b67464d4)
 [![Network Defense](https://img.shields.io/badge/Cisco-Network_Defense-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/earner/earned/share/7cd581a3-c209-4311-839a-115df5a7996c)
 [![Endpoint Security](https://img.shields.io/badge/Cisco-Endpoint_Security-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/4de58233-4fa8-4cd0-a09b-4135a390720f)
