@@ -74,23 +74,38 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 [![Python Essentials 1](https://img.shields.io/badge/Python-Python_Essentials_1-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.credly.com/badges/7dd8f8da-e269-4fbe-9d44-be03c863fc54)
 [![IT Essentials](https://img.shields.io/badge/Cisco-IT_Essentials-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3be8cfb6-088c-4f25-84e5-4c8a0c12c54c)
 
-#### Cloud, Vendor Security & Professional Training
+---
 
-[![AWS Skill Builder](https://img.shields.io/badge/AWS_Skill_Builder-Completed-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://skillbuilder.aws/)
-[![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
+### Cloud, Vendor Security & Professional Training
+
+#### AWS Skill Builder
+[![AWS Skill Builder](https://img.shields.io/badge/AWS_Skill_Builder-Training_Completed-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://skillbuilder.aws/)
+
+- **AWS Cloud Practitioner Essentials** — Completed
+- **AWS Technical Essentials** — Completed
+- **AWS Builder Labs: Introduction to AWS Cloud** — Completed
+- *Focus Areas:* Core compute, storage, and networking services, Identity and Access Management (IAM), and the AWS Shared Responsibility Model *(training courses only, not an AWS certification)*.
+
+#### Palo Alto Networks
+[![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
+
+- **Cybersecurity Fundamentals** — Completed
+- **Security Operations Fundamentals** — Completed
+- **Cloud Security Fundamentals** — Completed
+
+#### Fortinet Network Security Expert
 [![Fortinet Training](https://img.shields.io/badge/Fortinet-NSE_1--3_In_Progress-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
-[![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
 
-<details>
-<summary><b>Click to expand completed courses & training syllabus</b></summary>
-<br>
+- **NSE 1 — Introduction to the Threat Landscape** — In Progress
+- **NSE 2 — The Evolution of Cybersecurity** — In Progress
+- **NSE 3 — Fortinet Security Solutions** — In Progress
 
-- **AWS Skill Builder:** *AWS Cloud Practitioner Essentials*, *AWS Technical Essentials*, and *AWS Builder Labs: Introduction to AWS Cloud* (Core compute/storage/networking, IAM, and Shared Responsibility Model — *training courses only, not AWS certification*).
-- **Palo Alto Networks:** *Cybersecurity Fundamentals*, *Security Operations Fundamentals*, and *Cloud Security Fundamentals*.
-- **Fortinet Network Security Expert (In Progress):** *NSE 1 — Introduction to the Threat Landscape*, *NSE 2 — The Evolution of Cybersecurity*, and *NSE 3 — Fortinet Security Solutions*.
-- **Accenture & Fundación Fundaula:** *Cybersecurity Fundamentals I & II*, *Creativity & Innovation*, *Teamwork*, and *Self-Organization*.
+#### Accenture & Fundación Fundaula
+[![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
 
-</details>
+- **Cybersecurity Fundamentals I & II** — Completed
+- **Creativity & Innovation** — Completed
+- **Teamwork & Self-Organization** — Completed
 
 ---
 
@@ -100,5 +115,4 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 | :--- | :--- |
 | **SOC & Defensive Security** | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Snort](https://img.shields.io/badge/Snort_IDS-990000?style=flat-square) ![OpenSSL](https://img.shields.io/badge/OpenSSL_%2F_PKI-721412?style=flat-square&logo=openssl&logoColor=white) ![Regex](https://img.shields.io/badge/Regex_Log_Hunting-333333?style=flat-square) ![Zero Trust](https://img.shields.io/badge/NIST_Zero_Trust-005A9C?style=flat-square) |
 | **Networking & Firewalls** | ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS_%2F_Packet_Tracer-007A87?style=flat-square&logo=cisco&logoColor=white) ![OSPF](https://img.shields.io/badge/OSPFv2_%2F_VLANs_%2F_STP-0066CC?style=flat-square) ![ACLs](https://img.shields.io/badge/IPv4_ACLs_%2F_NAT_%2F_PAT-0066CC?style=flat-square) ![iptables](https://img.shields.io/badge/iptables_%2F_UFW-CC0000?style=flat-square) |
-| **OS, Virtualization & Cloud** | ![Kali Purple](https://img.shields.io/badge/Kali_Purple_ARM64-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu_%2F_Linux_CLI-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![VMware](https://img.shields.io/badge/VMware_Fusion-607078?style=flat-square&logo=vmware&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_Cloud_%2F_IAM-FF9900?style=flat-square&logo=amazonaws&logoColor=white) |
-| **Scripting, AI & Hardware** | ![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32_%2F_Arduino_%2F_RF-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Betaflight](https://img.shields.io/badge/FPV_Drones_%2F_Betaflight-222222?style=flat-square) ![AI Security](https://img.shields.io/badge/AI_for_Cybersecurity-8A2BE2?style=flat-square) |
+| **OS, Virtualization & Cloud** | ![Kali Purple](https://img.shields.io/badge/Kali_Purple_ARM64-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu_%2F_Linux_CLI-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![VMware](https://img.shields.io/badge/VMware_Fusion-607078?style=flat-square&logo=vmware&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![AWS](
