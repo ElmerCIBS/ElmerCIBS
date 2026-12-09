@@ -1,10 +1,10 @@
-<p align="center">
+\<p align="center">
   <img src="https://github.com/ElmerCIBS/ElmerCIBS/blob/main/Build%20It.%20Break%20It.%20Fix%20It.%20Repeat.png?raw=true" alt="Build It. Break It. Fix It. Repeat." width="90%">
 </p>
 
 <h1 align="center">Hi, I'm Elmer Chavarría</h1>
 
-<h3 align="center">Network Security & Cybersecurity | SOC · CCNA · Linux · Embedded Hardware</h3>
+<h3 align="center">IT Support | Cybersecurity & SOC Enthusiast | Cloud Security</h3>
 
 <p align="center">
   San José, Costa Rica · Spanish (Native) | English (B1+ Technical)
@@ -35,7 +35,7 @@
 
 ### About Me
 
-IT and Cybersecurity professional with a strong technical foundation in **SOC Operations, Network Engineering (CCNA), Linux Administration, Cloud Security, and Embedded Hardware**. Focused on building, securing, and troubleshooting reliable infrastructures through hands-on labs, packet/log analysis, and continuous defensive training.
+IT professional with a technical foundation in **Networking, Linux, IT Support, and Cybersecurity**. Interested in **Network Administration, SOC Operations, Cloud Infrastructure, and emerging technologies**. Focused on building secure, reliable systems through hands-on experience and continuous learning.
 
 ---
 
@@ -99,21 +99,4 @@ IT and Cybersecurity professional with a strong technical foundation in **SOC Op
 | Domain | Technologies, Protocols & Tools |
 | :--- | :--- |
 | **SOC & Defensive Security** | ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) ![Snort](https://img.shields.io/badge/Snort_IDS-990000?style=flat-square) ![OpenSSL](https://img.shields.io/badge/OpenSSL_/_PKI-721412?style=flat-square&logo=openssl&logoColor=white) ![Regex](https://img.shields.io/badge/Regex_Log_Hunting-333333?style=flat-square) ![Zero Trust](https://img.shields.io/badge/NIST_Zero_Trust-005A9C?style=flat-square) |
-| **Networking & Firewalls** | ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS_/_Packet_Tracer-007A87?style=flat-square&logo=cisco&logoColor=white) ![OSPF](https://img.shields.io/badge/OSPFv2_/_VLANs_/_STP-0066CC?style=flat-square) ![ACLs](https://img.shields.io/badge/IPv4_ACLs_/_NAT_/_PAT-0066CC?style=flat-square) ![iptables](https://img.shields.io/badge/iptables_/_UFW-CC0000?style=flat-square) |
-| **OS, Virtualization & Cloud** | ![Kali Purple](https://img.shields.io/badge/Kali_Purple_ARM64-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu_/_Linux_CLI-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![VMware](https://img.shields.io/badge/VMware_Fusion-607078?style=flat-square&logo=vmware&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white) ![AWS](https://img.shields.io/badge/AWS_Cloud_/_IAM-FF9900?style=flat-square&logo=amazonaws&logoColor=white) |
-| **Scripting, AI & Hardware** | ![Python](https://img.shields.io/badge/Python_3-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash_Scripting-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32_/_Arduino_/_RF-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Betaflight](https://img.shields.io/badge/FPV_Drones_/_Betaflight-222222?style=flat-square) ![AI Security](https://img.shields.io/badge/AI_for_Cybersecurity-8A2BE2?style=flat-square) |
-
----
-
-### GitHub Activity
-
-<p align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=ElmerCIBS&show_icons=true&theme=tokyonight&hide_border=true" alt="Elmer's GitHub Statistics" />
-  <img height="175" src="https://streak-stats.demolab.com/?user=ElmerCIBS&theme=tokyonight&hide_border=true" alt="Elmer's GitHub Contribution Streak" />
-</p>
-
----
-
-<p align="center">
-  <i>Build It. Break It. Fix It. Repeat. — Securing networks, systems, and hardware one lab at a time.</i>
-</p>
+| **Networking & Firewalls** | ![Cisco IOS](https://img.shields.io/badge/Cisco_IOS_/_Packet_Tracer-007A87?style=flat-square&logo=cisco&logoColor=white) ![OSPF](https://img.shields.io/badge/OSPFv2_/_VLANs_/_STP-0066CC?style=flat-square) ![ACLs](
