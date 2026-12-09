@@ -38,6 +38,13 @@
 IT professional with a technical foundation in **Networking, Linux, IT Support, and Cybersecurity**. Interested in **Network Administration, SOC Operations, Cloud Infrastructure, and emerging technologies**. Focused on building secure, reliable systems through hands-on experience and continuous learning.
 
 ---
+### Education
+
+#### CETAV – Center for Technology and Visual Arts (Fundación Parque La Libertad)
+**Technical Degree in Cybersecurity** · *San José, Costa Rica · Graduated 2026*
+
+- **Curriculum & Focus Areas:** Network Security, Cyber Defense, Vulnerability Analysis, Operating Systems, Databases, and Information Security Governance & Ethics.
+- **Academic Alignment:** 20-month competency-based technical program endorsed by Costa Rica's National Learning Institute (INA) and aligned with the National Qualifications Framework in partnership with UTN and Cisco Networking Academy.
 
 ### Verified Badges & Certifications
 
