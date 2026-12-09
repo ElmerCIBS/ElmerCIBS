@@ -1,6 +1,6 @@
-\<p align="center">
+<div align="center">
   <img src="https://github.com/ElmerCIBS/ElmerCIBS/blob/main/Build%20It.%20Break%20It.%20Fix%20It.%20Repeat.png?raw=true" alt="Build It. Break It. Fix It. Repeat." width="90%">
-</p>
+</div>
 
 <h1 align="center">Hi, I'm Elmer Chavarría</h1>
 
