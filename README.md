@@ -94,7 +94,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 #### Fortinet Network Security Expert
 [![Fortinet Training](https://img.shields.io/badge/Fortinet-NSE_1--3_In_Progress-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
 
-- **NSE 1 — Introduction to the Threat Landscape** — In Progress
+- **NSE 1 — Introduction to the Threat Landscape** — Completed
 - **NSE 2 — The Evolution of Cybersecurity** — In Progress
 - **NSE 3 — Fortinet Security Solutions** — In Progress
 
