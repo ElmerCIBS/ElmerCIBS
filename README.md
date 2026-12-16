@@ -88,7 +88,9 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 [![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
 
 - **Cybersecurity Fundamentals** — Completed
+- **Network Security Fundamentals** — Completed
 - **Security Operations Fundamentals** — Completed
+- **Introduction to Security Operations (SecOps)** — Completed
 - **Cloud Security Fundamentals** — Completed
 
 #### Fortinet Network Security Expert FortiGate Operator
