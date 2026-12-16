@@ -91,12 +91,12 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **Security Operations Fundamentals** — Completed
 - **Cloud Security Fundamentals** — Completed
 
-#### Fortinet Network Security Expert
+#### Fortinet Network Security Expert FortiGate Operator
 [![Fortinet Training](https://img.shields.io/badge/Fortinet-NSE_1--3_In_Progress-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
 
 - **NSE 1 — Introduction to the Threat Landscape** — Completed
 - **NSE 2 — The Evolution of Cybersecurity** — Completed
-- **NSE 3 — Fortinet Security Solutions** — In Progress
+- **NSE 3 — Fortinet Security Solutions** — Completed
 
 #### Accenture & Fundación Fundaula
 [![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
