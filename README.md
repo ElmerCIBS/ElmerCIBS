@@ -70,10 +70,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 [![Linux Essentials](https://img.shields.io/badge/Linux-Linux_Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/5d2b98d3-d1e4-4705-89c6-cd3c6f4f5d4a)
 [![Python Essentials 1](https://img.shields.io/badge/Python-Python_Essentials_1-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.credly.com/badges/7dd8f8da-e269-4fbe-9d44-be03c863fc54)
 [![IT Essentials](https://img.shields.io/badge/Cisco-IT_Essentials-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3be8cfb6-088c-4f25-84e5-4c8a0c12c54c)
-
 ---
-
-
 ### Cloud, Vendor Security & Professional Training
 
 #### AWS Skill Builder
@@ -93,12 +90,13 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **Introduction to Security Operations (SecOps)**
 - **Cloud Security Fundamentals**
 
-#### Fortinet Network Security Expert (NSE)**FortiGate Operator**
-[![Fortinet Training](https://img.shields.io/badge/Fortinet-NSE_1--3-Training_Completed-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
+#### Fortinet Network Security Expert (NSE)
+[![Fortinet Training](https://img.shields.io/badge/Fortinet-Training_Completed-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
 
 - **NSE 1 — Introduction to the Threat Landscape**
 - **NSE 2 — The Evolution of Cybersecurity**
 - **NSE 3 — Fortinet Security Solutions**
+- **FortiGate Operator**
 
 #### Accenture & Fundación Fundaula
 [![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
@@ -106,10 +104,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **Cybersecurity Fundamentals I & II**
 - **Creativity & Innovation**
 - **Teamwork & Self-Organization**
-
-
 ---
-
 ### Technical Stack & Domains
 
 | Domain | Technologies, Protocols & Tools |
