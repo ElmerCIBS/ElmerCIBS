@@ -73,38 +73,41 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 
 ---
 
+
 ### Cloud, Vendor Security & Professional Training
 
 #### AWS Skill Builder
 [![AWS Skill Builder](https://img.shields.io/badge/AWS_Skill_Builder-Training_Completed-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://skillbuilder.aws/)
 
-- **AWS Cloud Practitioner Essentials** — Completed
-- **AWS Technical Essentials** — Completed
-- **AWS Builder Labs: Introduction to AWS Cloud** — Completed
-- *Focus Areas:* Core compute, storage, and networking services, Identity and Access Management (IAM), and the AWS Shared Responsibility Model *(training courses only, not an AWS certification)*.
+- **AWS Cloud Practitioner Essentials**
+- **AWS Technical Essentials**
+- **AWS Builder Labs: Introduction to AWS Cloud**
+- *Focus Areas:* Core compute, storage, and networking services, Identity and Access Management (IAM), and the AWS Shared Responsibility Model *(training courses, not AWS certifications).*
 
 #### Palo Alto Networks
 [![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
 
-- **Cybersecurity Fundamentals** — Completed
-- **Network Security Fundamentals** — Completed
-- **Security Operations Fundamentals** — Completed
-- **Introduction to Security Operations (SecOps)** — Completed
-- **Cloud Security Fundamentals** — Completed
+- **Cybersecurity Fundamentals**
+- **Network Security Fundamentals**
+- **Security Operations Fundamentals**
+- **Introduction to Security Operations (SecOps)**
+- **Cloud Security Fundamentals**
 
-#### Fortinet Network Security Expert FortiGate Operator
+#### Fortinet Network Security Expert (NSE)
 [![Fortinet Training](https://img.shields.io/badge/Fortinet-NSE_1--3-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
 
-- **NSE 1 — Introduction to the Threat Landscape** — Completed
-- **NSE 2 — The Evolution of Cybersecurity** — Completed
-- **NSE 3 — Fortinet Security Solutions** — Completed
+- **NSE 1 — Introduction to the Threat Landscape**
+- **NSE 2 — The Evolution of Cybersecurity**
+- **NSE 3 — Fortinet Security Solutions**
+- **FortiGate Operator**
 
 #### Accenture & Fundación Fundaula
 [![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
 
-- **Cybersecurity Fundamentals I & II** — Completed
-- **Creativity & Innovation** — Completed
-- **Teamwork & Self-Organization** — Completed
+- **Cybersecurity Fundamentals I & II**
+- **Creativity & Innovation**
+- **Teamwork & Self-Organization**
+
 
 ---
 
