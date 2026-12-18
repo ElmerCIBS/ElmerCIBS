@@ -74,6 +74,10 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 [![NSE 2](https://img.shields.io/badge/Fortinet-NSE_2:_The_Evolution_of_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/c3796dcd-4214-4574-bf3e-f81cf3421a57)
 [![NSE 3](https://img.shields.io/badge/Fortinet-NSE_3:_Fortinet_Security_Solutions-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/b166e6ef-d534-4ba6-b7d9-5c1f3c4f46c9)
 
+**OPSWAT Academy**  
+
+[![ICIP](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_(ICIP)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/291390f6-0d85-4b3c-94bc-1bba6ea1586d)
+[![OCFA](https://img.shields.io/badge/OPSWAT-Cybersecurity_Fundamentals_Associate_(OCFA)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/aabcb153-5a21-4e0c-aa75-e50620105680)
 #### Palo Alto Networks
 [![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
 
@@ -93,11 +97,6 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **AWS Technical Essentials**
 - **AWS Builder Labs: Introduction to AWS Cloud**
 - *Focus Areas:* Core compute, storage, and networking services, Identity and Access Management (IAM), and the AWS Shared Responsibility Model *(training courses, not AWS certifications).*
-
-  **OPSWAT Academy**  
-
-[![ICIP](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_(ICIP)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/291390f6-0d85-4b3c-94bc-1bba6ea1586d)
-[![OCFA](https://img.shields.io/badge/OPSWAT-Cybersecurity_Fundamentals_Associate_(OCFA)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/aabcb153-5a21-4e0c-aa75-e50620105680)
   
 **Operating Systems, Hardware & Programming** 
 
