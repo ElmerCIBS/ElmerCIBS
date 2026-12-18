@@ -68,12 +68,21 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 [![CCNA 3](https://img.shields.io/badge/Cisco-CCNA_III:_Enterprise_Networking,_Security,_and_Automation-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/earner/earned/share/fa7c72d6-a7a3-458b-ba93-32a052f745c6)
 [![Networking Basics](https://img.shields.io/badge/Cisco-Networking_Basics-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/aec596c3-d414-4943-b0bc-8b6ce7d7842b)
 
-**Operating Systems, Hardware & Programming** 
+**Fortinet Network Security Expert (NSE)**  
 
-[![Linux Essentials](https://img.shields.io/badge/Linux-Linux_Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/5d2b98d3-d1e4-4705-89c6-cd3c6f4f5d4a)
-[![Python Essentials 1](https://img.shields.io/badge/Python-Python_Essentials_1-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.credly.com/badges/7dd8f8da-e269-4fbe-9d44-be03c863fc54)
-[![IT Essentials](https://img.shields.io/badge/Cisco-IT_Essentials-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3be8cfb6-088c-4f25-84e5-4c8a0c12c54c)
----
+[![NSE 1](https://img.shields.io/badge/Fortinet-NSE_1:_Introduction_to_the_Threat_Landscape-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/2ba5628e-4aea-4858-a8a6-138f70c09af1)
+[![NSE 2](https://img.shields.io/badge/Fortinet-NSE_2:_The_Evolution_of_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/c3796dcd-4214-4574-bf3e-f81cf3421a57)
+[![NSE 3](https://img.shields.io/badge/Fortinet-NSE_3:_Fortinet_Security_Solutions-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/b166e6ef-d534-4ba6-b7d9-5c1f3c4f46c9)
+
+#### Palo Alto Networks
+[![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
+
+- **Cybersecurity Fundamentals**
+- **Network Security Fundamentals**
+- **Security Operations Fundamentals**
+- **Introduction to Security Operations (SecOps)**
+- **Cloud Security Fundamentals**
+
 ### Cloud, Vendor Security & Professional Training
 
 #### AWS Skill Builder
@@ -85,25 +94,17 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **AWS Builder Labs: Introduction to AWS Cloud**
 - *Focus Areas:* Core compute, storage, and networking services, Identity and Access Management (IAM), and the AWS Shared Responsibility Model *(training courses, not AWS certifications).*
 
-#### Palo Alto Networks
-[![Palo Alto Networks](https://img.shields.io/badge/Palo_Alto_Networks-Training_Completed-F15A29?style=for-the-badge&logo=paloaltonetworks&logoColor=white)](https://www.paloaltonetworks.com/)
-
-- **Cybersecurity Fundamentals**
-- **Network Security Fundamentals**
-- **Security Operations Fundamentals**
-- **Introduction to Security Operations (SecOps)**
-- **Cloud Security Fundamentals**
-
-**Fortinet Network Security Expert (NSE)**  
-
-[![NSE 1](https://img.shields.io/badge/Fortinet-NSE_1:_Introduction_to_the_Threat_Landscape-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/2ba5628e-4aea-4858-a8a6-138f70c09af1)
-[![NSE 2](https://img.shields.io/badge/Fortinet-NSE_2:_The_Evolution_of_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/c3796dcd-4214-4574-bf3e-f81cf3421a57)
-[![NSE 3](https://img.shields.io/badge/Fortinet-NSE_3:_Fortinet_Security_Solutions-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/b166e6ef-d534-4ba6-b7d9-5c1f3c4f46c9)
-
-**OPSWAT Academy**  
+  **OPSWAT Academy**  
 
 [![ICIP](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_(ICIP)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/291390f6-0d85-4b3c-94bc-1bba6ea1586d)
 [![OCFA](https://img.shields.io/badge/OPSWAT-Cybersecurity_Fundamentals_Associate_(OCFA)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/aabcb153-5a21-4e0c-aa75-e50620105680)
+  
+**Operating Systems, Hardware & Programming** 
+
+[![Linux Essentials](https://img.shields.io/badge/Linux-Linux_Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/5d2b98d3-d1e4-4705-89c6-cd3c6f4f5d4a)
+[![Python Essentials 1](https://img.shields.io/badge/Python-Python_Essentials_1-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.credly.com/badges/7dd8f8da-e269-4fbe-9d44-be03c863fc54)
+[![IT Essentials](https://img.shields.io/badge/Cisco-IT_Essentials-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3be8cfb6-088c-4f25-84e5-4c8a0c12c54c)
+
   
 #### Accenture & Fundación Fundaula
 [![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
@@ -112,6 +113,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **Creativity & Innovation**
 - **Teamwork & Self-Organization**
 ---
+
 ### Technical Stack & Domains
 
 | Domain | Technologies, Protocols & Tools |
