@@ -50,7 +50,8 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 
 #### Cisco Networking Academy (Verified via Credly)
 
-**Cybersecurity & Defensive Operations**  
+**Cybersecurity & Defensive Operations**
+
 [![Junior Cybersecurity Analyst Career Path](https://img.shields.io/badge/Cisco-Junior_Cybersecurity_Analyst_Career_Path-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/23216ba5-f615-4cdb-8845-9fd5b67464d4)
 [![CyberOps Associate](https://img.shields.io/badge/Cisco-CyberOps_Associate-007A87?style=for-the-badge&logo=cisco&logoColor=white)](PEGA_TU_LINK_DE_CREDLY_AQUI)
 [![Ethical Hacker](https://img.shields.io/badge/Cisco-Ethical_Hacker-007A87?style=for-the-badge&logo=cisco&logoColor=white)](PEGA_TU_LINK_DE_CREDLY_AQUI)
@@ -60,13 +61,15 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 [![Introduction to Cybersecurity](https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/d9310bd2-d1d5-4451-aa66-d4436bbf65c3)
 [![Introduction to IoT](https://img.shields.io/badge/Cisco-Introduction_to_IoT-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/5c2f968d-bc66-4c82-afd5-05c7884aa860/public_url)
 
-**Networking Infrastructure (CCNA v7.0)**  
+**Networking Infrastructure (CCNA v7.0)** 
+
 [![CCNA 1](https://img.shields.io/badge/Cisco-CCNA_I:_Introduction_to_Networks-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/04e21ad0-7519-4e38-b875-6e2aca960ec6)
 [![CCNA 2](https://img.shields.io/badge/Cisco-CCNA_II:_Switching,_Routing,_&_Wireless-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/ef5092ea-2a23-4229-9faa-ae8ec7b07c13)
 [![CCNA 3](https://img.shields.io/badge/Cisco-CCNA_III:_Enterprise_Networking,_Security,_and_Automation-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/earner/earned/share/fa7c72d6-a7a3-458b-ba93-32a052f745c6)
 [![Networking Basics](https://img.shields.io/badge/Cisco-Networking_Basics-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/aec596c3-d414-4943-b0bc-8b6ce7d7842b)
 
-**Operating Systems, Hardware & Programming**  
+**Operating Systems, Hardware & Programming** 
+
 [![Linux Essentials](https://img.shields.io/badge/Linux-Linux_Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.credly.com/badges/5d2b98d3-d1e4-4705-89c6-cd3c6f4f5d4a)
 [![Python Essentials 1](https://img.shields.io/badge/Python-Python_Essentials_1-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.credly.com/badges/7dd8f8da-e269-4fbe-9d44-be03c863fc54)
 [![IT Essentials](https://img.shields.io/badge/Cisco-IT_Essentials-007A87?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com/badges/3be8cfb6-088c-4f25-84e5-4c8a0c12c54c)
@@ -74,6 +77,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 ### Cloud, Vendor Security & Professional Training
 
 #### AWS Skill Builder
+
 [![AWS Skill Builder](https://img.shields.io/badge/AWS_Skill_Builder-Training_Completed-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://skillbuilder.aws/)
 
 - **AWS Cloud Practitioner Essentials**
