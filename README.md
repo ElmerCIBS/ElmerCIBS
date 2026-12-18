@@ -97,7 +97,13 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **NSE 2 — The Evolution of Cybersecurity**
 - **NSE 3 — Fortinet Security Solutions**
 - **FortiGate Operator**
+- 
+#### OPSWAT Academy
+[![OPSWAT Academy](https://img.shields.io/badge/OPSWAT_Academy-ICIP_Certified-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://learn.opswatacademy.com/certificate/5K1vpRUcaQ)
 
+- **ICIP — Introduction to Critical Infrastructure Protection** (Issued: 12/2026 | Expires: 12/2027)
+- **Certificate ID:** `5K1vpRUcaQ` · [Verify Credential](https://learn.opswatacademy.com/certificate/5K1vpRUcaQ)
+  
 #### Accenture & Fundación Fundaula
 [![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
 
