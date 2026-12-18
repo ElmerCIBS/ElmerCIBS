@@ -99,8 +99,8 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **FortiGate Operator**
 
 **OPSWAT Academy**  
-[![ICIP](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_(ICIP)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://learn.opswatacademy.com/certificate/5K1vpRUcaQ)
-[![OCFA](https://img.shields.io/badge/OPSWAT-Cybersecurity_Fundamentals_Associate_(OCFA)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://learn.opswatacademy.com/certificate/CvxGr7cvPA)
+[![ICIP](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_(ICIP)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/291390f6-0d85-4b3c-94bc-1bba6ea1586d)
+[![OCFA](https://img.shields.io/badge/OPSWAT-Cybersecurity_Fundamentals_Associate_(OCFA)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/aabcb153-5a21-4e0c-aa75-e50620105680)
   
 #### Accenture & Fundación Fundaula
 [![Accenture Training](https://img.shields.io/badge/Accenture_&_Fundaula-Training_Completed-A100FF?style=for-the-badge&logo=accenture&logoColor=white)](https://www.accenture.com/)
