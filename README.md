@@ -101,7 +101,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 #### OPSWAT Academy
 [![OPSWAT Academy](https://img.shields.io/badge/OPSWAT_Academy-ICIP_Certified-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://learn.opswatacademy.com/certificate/5K1vpRUcaQ)
 
-- **ICIP — Introduction to Critical Infrastructure Protection** (Issued: 12/2026 | Expires: 12/2027)
+- **ICIP — Introduction to Critical Infrastructure Protection** 
 - **Certificate ID:** `5K1vpRUcaQ` · [Verify Credential](https://learn.opswatacademy.com/certificate/5K1vpRUcaQ)
   
 #### Accenture & Fundación Fundaula
