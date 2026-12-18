@@ -91,6 +91,7 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **Cloud Security Fundamentals**
 
 **Fortinet Network Security Expert (NSE)**  
+
 [![NSE 1](https://img.shields.io/badge/Fortinet-NSE_1:_Introduction_to_the_Threat_Landscape-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/2ba5628e-4aea-4858-a8a6-138f70c09af1)
 [![NSE 2](https://img.shields.io/badge/Fortinet-NSE_2:_The_Evolution_of_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/c3796dcd-4214-4574-bf3e-f81cf3421a57)
 [![NSE 3](https://img.shields.io/badge/Fortinet-NSE_3:_Fortinet_Security_Solutions-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/b166e6ef-d534-4ba6-b7d9-5c1f3c4f46c9)
