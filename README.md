@@ -90,15 +90,13 @@ IT professional with a technical foundation in **Networking, Linux, IT Support, 
 - **Introduction to Security Operations (SecOps)**
 - **Cloud Security Fundamentals**
 
-#### Fortinet Network Security Expert (NSE)
-[![Fortinet Training](https://img.shields.io/badge/Fortinet-Training_Completed-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://training.fortinet.com/)
-
-- **NSE 1 — Introduction to the Threat Landscape**
-- **NSE 2 — The Evolution of Cybersecurity**
-- **NSE 3 — Fortinet Security Solutions**
-- **FortiGate Operator**
+**Fortinet Network Security Expert (NSE)**  
+[![NSE 1](https://img.shields.io/badge/Fortinet-NSE_1:_Introduction_to_the_Threat_Landscape-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/2ba5628e-4aea-4858-a8a6-138f70c09af1)
+[![NSE 2](https://img.shields.io/badge/Fortinet-NSE_2:_The_Evolution_of_Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/c3796dcd-4214-4574-bf3e-f81cf3421a57)
+[![NSE 3](https://img.shields.io/badge/Fortinet-NSE_3:_Fortinet_Security_Solutions-EE3124?style=for-the-badge&logo=fortinet&logoColor=white)](https://www.credly.com/earner/earned/badge/b166e6ef-d534-4ba6-b7d9-5c1f3c4f46c9)
 
 **OPSWAT Academy**  
+
 [![ICIP](https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_(ICIP)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/291390f6-0d85-4b3c-94bc-1bba6ea1586d)
 [![OCFA](https://img.shields.io/badge/OPSWAT-Cybersecurity_Fundamentals_Associate_(OCFA)-1E2A78?style=for-the-badge&logo=shield&logoColor=white)](https://www.credly.com/earner/earned/badge/aabcb153-5a21-4e0c-aa75-e50620105680)
   
